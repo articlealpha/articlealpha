@@ -1,4 +1,4 @@
-# ArticleAlpha Python Client 📈
+# ArticleAlpha Python Client
 
 The official Python wrapper for the [ArticleAlpha](https://articlealpha.com) API. 
 
@@ -41,12 +41,11 @@ nvda_info = ArticleAlpha.get_ticker_details("NVDA")
 print(nvda_info['description']['extract'])
 ```
 
-## ⚖️ Data Source & Attribution
+## Data Source & Attribution
 
 This project utilizes data from the **Wikimedia Metrics API**.
 
-- **Source:** [Wikimedia REST API](https://wikimedia.org/api/rest_v1/)
-- **License:** Data is sourced from Wikipedia and available under the [Creative Commons Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Source:** [Wikimedia API](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/concepts/page-views.html)
 - **Trademark Notice:** Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. ArticleAlpha is an independent project and is not affiliated with or endorsed by the Wikimedia Foundation.
 
 ## Disclaimer
