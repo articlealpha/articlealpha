@@ -10,35 +10,17 @@ ArticleAlpha tracks investor curiosity by monitoring Wikipedia pageview trends f
 pip install articlealpha
 ```
 
-## Quick Start
-
-### 1. Load Full Market History
-The most common use case is pulling the daily time-series for all tracked symbols.
+### Usage
 
 ```python
 from articlealpha import ArticleAlpha
 
-# Returns a Pandas DataFrame
+# Get daily time-series for all stocks
 df = ArticleAlpha.get_timeseries()
-
 print(df.head())
-# Columns: [Ticker, Date, Raw Views, Smoothed Views, Baseline (30d), Multiplier, Wiki Edits]
-```
 
-### 2. Get Market Snapshot (Heatmap Data)
-Get the latest metrics and "Heat Scores" for the current day.
-
-```python
-summary = ArticleAlpha.get_summary()
-top_movers = summary.sort_values('stats.multiplier', ascending=False)
-```
-
-### 3. Get Ticker Metadata
-Fetch Wikipedia extracts, thumbnails, and related company facts.
-
-```python
-nvda_info = ArticleAlpha.get_ticker_details("NVDA")
-print(nvda_info['description']['extract'])
+# Get deep details for a specific ticker
+nvda = ArticleAlpha.get_ticker_details("NVDA")
 ```
 
 ## Data Source & Attribution
