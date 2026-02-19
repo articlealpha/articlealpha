@@ -2,7 +2,7 @@
 
 The official Python wrapper for the [ArticleAlpha](https://articlealpha.com) API. 
 
-ArticleAlpha tracks investor curiosity by monitoring Wikipedia pageview trends for hundreds of global stocks. This library allows data scientists and analysts to pull that "Attention Data" directly into Pandas for behavioral finance research.
+ArticleAlpha tracks investor curiosity by monitoring Wikipedia pageview trends for hundreds of stocks. This library allows data scientists and analysts to pull that "Attention Data" directly into Pandas for behavioral finance research.
 
 ## Installation
 
